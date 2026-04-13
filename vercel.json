@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/img.js": {
+      "runtime": "edge"
+    }
+  },
+  "rewrites": [
+    { "source": "/informe", "destination": "/index.html" }
+  ]
+}
